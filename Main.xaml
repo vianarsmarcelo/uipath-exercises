@@ -94,48 +94,48 @@
       <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1191,3703" sap2010:WorkflowViewState.IdRef="Sequence_2">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1191,4513" sap2010:WorkflowViewState.IdRef="Sequence_2">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:DeleteFileX sap2010:Annotation.AnnotationText="Deletes Sales Results file for development purposes. It avoids duplicate data." DisplayName="Delete Sales Results File" sap:VirtualizedContainerService.HintSize="560,206" sap2010:WorkflowViewState.IdRef="DeleteFileX_2" Path="[&quot;Sales Results\SalesResults-&quot; + DateTime.Now.ToString(&quot;yyyy-MM-dd&quot;) + &quot;.xlsx&quot;]">
+    <ui:DeleteFileX sap2010:Annotation.AnnotationText="Deletes Sales Results file for development purposes. It avoids duplicate data." DisplayName="Delete Sales Results File" sap:VirtualizedContainerService.HintSize="596,206" sap2010:WorkflowViewState.IdRef="DeleteFileX_2" Path="[&quot;Sales Results\SalesResults-&quot; + DateTime.Now.ToString(&quot;yyyy-MM-dd&quot;) + &quot;.xlsx&quot;]">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </ui:DeleteFileX>
-    <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" sap2010:Annotation.AnnotationText="Creates daily Sales Results files, adds the header, adds individual reports, generates pivot table and chart." DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="560,3474" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
+    <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" sap2010:Annotation.AnnotationText="Creates daily Sales Results files, adds the header, adds individual reports, generates pivot table and chart." DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="596,4284" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
       <ueab:ExcelProcessScopeX.Body>
         <ActivityAction x:TypeArguments="ui:IExcelProcess">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="558,3348" sap2010:WorkflowViewState.IdRef="Sequence_1">
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="594,4158" sap2010:WorkflowViewState.IdRef="Sequence_1">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <ueab:ExcelApplicationCard DisplayName="Use Sales Results Excel File" sap:VirtualizedContainerService.HintSize="524,3288" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" TemplatePath="Sales Results\SalesResults-2026-09-09.xlsx" UseTemplate="True" WorkbookPath="[&quot;Sales Results\SalesResults-&quot; + DateTime.Now.ToString(&quot;yyyy-MM-dd&quot;) + &quot;.xlsx&quot;]">
+            <ueab:ExcelApplicationCard DisplayName="Use Sales Results Excel File" sap:VirtualizedContainerService.HintSize="560,4098" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" TemplatePath="Sales Results\SalesResults-2026-09-09.xlsx" UseTemplate="True" WorkbookPath="[&quot;Sales Results\SalesResults-&quot; + DateTime.Now.ToString(&quot;yyyy-MM-dd&quot;) + &quot;.xlsx&quot;]">
               <ueab:ExcelApplicationCard.Body>
                 <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
                   <ActivityAction.Argument>
                     <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="SalesResults" />
                   </ActivityAction.Argument>
-                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="522,3044" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="558,3854" sap2010:WorkflowViewState.IdRef="Sequence_3">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
-                    <ueab:WriteCellX Cell="[SalesResults.Sheet(&quot;Planilha1&quot;).Cell(&quot;A1&quot;)]" DisplayName="Write Item Header Cell" sap:VirtualizedContainerService.HintSize="488,244" sap2010:WorkflowViewState.IdRef="WriteCellX_1" Value="[&quot;Item&quot;]" />
-                    <ueab:WriteCellX Cell="[SalesResults.Sheet(&quot;Planilha1&quot;).Cell(&quot;B1&quot;)]" DisplayName="Write Unit Price Header Cell" sap:VirtualizedContainerService.HintSize="488,244" sap2010:WorkflowViewState.IdRef="WriteCellX_2" Value="[&quot;Unit Price ($)&quot;]" />
-                    <ueab:WriteCellX Cell="[SalesResults.Sheet(&quot;Planilha1&quot;).Cell(&quot;C1&quot;)]" DisplayName="Write Items Sold Cell" sap:VirtualizedContainerService.HintSize="488,244" sap2010:WorkflowViewState.IdRef="WriteCellX_3" Value="[&quot;Items Sold&quot;]" />
-                    <ueab:WriteCellX Cell="[SalesResults.Sheet(&quot;Planilha1&quot;).Cell(&quot;D1&quot;)]" DisplayName="Write Total Income Header Cell" sap:VirtualizedContainerService.HintSize="488,244" sap2010:WorkflowViewState.IdRef="WriteCellX_4" Value="[&quot;Total Income&quot;]" />
-                    <ueab:FormatRangeX DisplayName="Format Cells" sap:VirtualizedContainerService.HintSize="488,129" sap2010:WorkflowViewState.IdRef="FormatRangeX_1" Range="[SalesResults.Sheet(&quot;Planilha1&quot;).Range(&quot;A1:D1&quot;)]">
+                    <ueab:WriteCellX Cell="[SalesResults.Sheet(&quot;Sheet1&quot;).Cell(&quot;A1&quot;)]" DisplayName="Write Item Header Cell" sap:VirtualizedContainerService.HintSize="524,244" sap2010:WorkflowViewState.IdRef="WriteCellX_1" Value="[&quot;Item&quot;]" />
+                    <ueab:WriteCellX Cell="[SalesResults.Sheet(&quot;Sheet1&quot;).Cell(&quot;B1&quot;)]" DisplayName="Write Unit Price Header Cell" sap:VirtualizedContainerService.HintSize="524,244" sap2010:WorkflowViewState.IdRef="WriteCellX_2" Value="[&quot;Unit Price ($)&quot;]" />
+                    <ueab:WriteCellX Cell="[SalesResults.Sheet(&quot;Sheet1&quot;).Cell(&quot;C1&quot;)]" DisplayName="Write Items Sold Cell" sap:VirtualizedContainerService.HintSize="524,244" sap2010:WorkflowViewState.IdRef="WriteCellX_3" Value="[&quot;Items Sold&quot;]" />
+                    <ueab:WriteCellX Cell="[SalesResults.Sheet(&quot;Sheet1&quot;).Cell(&quot;D1&quot;)]" DisplayName="Write Total Income Header Cell" sap:VirtualizedContainerService.HintSize="524,244" sap2010:WorkflowViewState.IdRef="WriteCellX_4" Value="[&quot;Total Income&quot;]" />
+                    <ueab:FormatRangeX DisplayName="Format Cells" sap:VirtualizedContainerService.HintSize="524,129" sap2010:WorkflowViewState.IdRef="FormatRangeX_1" Range="[SalesResults.Sheet(&quot;Sheet1&quot;).Range(&quot;A1:D1&quot;)]">
                       <ueab:FormatRangeX.Alignment>
                         <ui:AlignmentOptions HorizontalAlignment="xlHAlignGeneral" VerticalAlignment="xlVAlignCenter" WrapText="False" />
                       </ueab:FormatRangeX.Alignment>
@@ -146,7 +146,7 @@
                         <ueab:GeneralFormat />
                       </ueab:FormatRangeX.Format>
                     </ueab:FormatRangeX>
-                    <ui:ForEachFileX DisplayName="For Each Excel Report File in Folder" Folder="Daily Reports" sap:VirtualizedContainerService.HintSize="488,911" sap2010:WorkflowViewState.IdRef="ForEachFileX_1" IncludeSubDirectories="False" OrderBy="NameAscFirst" SkipFolderWithoutPermission="False">
+                    <ui:ForEachFileX DisplayName="For Each Excel Report File in Folder" Folder="Daily Reports" sap:VirtualizedContainerService.HintSize="524,1721" sap2010:WorkflowViewState.IdRef="ForEachFileX_1" IncludeSubDirectories="False" OrderBy="NameAscFirst" SkipFolderWithoutPermission="False">
                       <ui:ForEachFileX.Body>
                         <ActivityAction x:TypeArguments="si:FileInfo, x:Int32">
                           <ActivityAction.Argument1>
@@ -155,25 +155,48 @@
                           <ActivityAction.Argument2>
                             <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
                           </ActivityAction.Argument2>
-                          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,715" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="522,1525" sap2010:WorkflowViewState.IdRef="Sequence_4">
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
-                            <ueab:ExcelApplicationCard DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="452,655" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_2" ResizeWindow="None" TemplatePath="Daily Reports\Coffee Shop 1.xlsx" UseTemplate="True" WorkbookPath="[CurrentFile.FullName]">
+                            <ueab:ExcelApplicationCard DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="488,1465" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_2" ResizeWindow="None" TemplatePath="Daily Reports\Coffee Shop 1.xlsx" UseTemplate="True" WorkbookPath="[CurrentFile.FullName]">
                               <ueab:ExcelApplicationCard.Body>
                                 <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
                                   <ActivityAction.Argument>
                                     <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="SourceExcel" />
                                   </ActivityAction.Argument>
-                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,411" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,1221" sap2010:WorkflowViewState.IdRef="Sequence_5">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
-                                    <ueab:AppendRangeX StartingColumnName="{x:Null}" DestinationHasHeaders="False" DestinationRange="[SalesResults.Sheet(&quot;Planilha1&quot;)]" DisplayName="Append Range" HasHeaders="True" sap:VirtualizedContainerService.HintSize="416,351" sap2010:WorkflowViewState.IdRef="AppendRangeX_1" PasteOptions="Values" SourceRange="[SourceExcel.Sheet(&quot;Sheet1&quot;).Range(&quot;A1:D11&quot;)]" Transpose="False" />
+                                    <If Condition="[SourceExcel.SelectedSheet.Name IsNot &quot;Sheet1&quot;]" DisplayName="If sheet has a different name" sap:VirtualizedContainerService.HintSize="452,810" sap2010:WorkflowViewState.IdRef="If_1">
+                                      <If.Then>
+                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,426" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ueab:RenameSheetX DisplayName="Rename report Sheet" From="[SourceExcel.SelectedSheet]" sap:VirtualizedContainerService.HintSize="416,187" sap2010:WorkflowViewState.IdRef="RenameSheetX_1" To="Sheet1" />
+                                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,179" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;File containing sheet with unexpected name. Sheet has been renamed.&quot;]" />
+                                        </Sequence>
+                                      </If.Then>
+                                      <If.Else>
+                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,239" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,179" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Sheet has expected name.&quot;]" />
+                                        </Sequence>
+                                      </If.Else>
+                                    </If>
+                                    <ueab:AppendRangeX StartingColumnName="{x:Null}" DestinationHasHeaders="False" DestinationRange="[SalesResults.Sheet(&quot;Sheet1&quot;)]" DisplayName="Append Range" HasHeaders="True" sap:VirtualizedContainerService.HintSize="452,351" sap2010:WorkflowViewState.IdRef="AppendRangeX_1" PasteOptions="Values" SourceRange="[SourceExcel.Sheet(&quot;Sheet1&quot;).Range(&quot;A1:D51&quot;)]" Transpose="False" />
                                   </Sequence>
                                 </ActivityAction>
                               </ueab:ExcelApplicationCard.Body>
@@ -188,8 +211,8 @@
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
                     </ui:ForEachFileX>
-                    <ueab:AutoFitX Columns="True" DisplayName="Autofit Range Sales Results" sap:VirtualizedContainerService.HintSize="488,129" sap2010:WorkflowViewState.IdRef="AutoFitX_1" Range="[SalesResults.Sheet(&quot;Planilha1&quot;)]" Rows="True" />
-                    <ueab:CreatePivotTableXv2 DestinationRange="[SalesResults.Sheet(&quot;Planilha2&quot;).Range(&quot;A1&quot;)]" DisplayName="Create Sales Results Pivot Table" sap:VirtualizedContainerService.HintSize="488,839" sap2010:WorkflowViewState.IdRef="CreatePivotTableXv2_1" LayoutRowType="Compact" Range="[SalesResults.Sheet(&quot;Planilha1&quot;).Range(&quot;A1:D41&quot;)]" TableName="SalesByStore" ValuesMode="Columns">
+                    <ueab:AutoFitX Columns="True" DisplayName="Autofit Range Sales Results" sap:VirtualizedContainerService.HintSize="524,129" sap2010:WorkflowViewState.IdRef="AutoFitX_1" Range="[SalesResults.Sheet(&quot;Sheet1&quot;)]" Rows="True" />
+                    <ueab:CreatePivotTableXv2 DestinationRange="[SalesResults.Sheet(&quot;Sheet2&quot;).Range(&quot;A1&quot;)]" DisplayName="Create Sales Results Pivot Table" sap:VirtualizedContainerService.HintSize="524,839" sap2010:WorkflowViewState.IdRef="CreatePivotTableXv2_1" LayoutRowType="Compact" Range="[SalesResults.Sheet(&quot;Sheet1&quot;).Range(&quot;A1:D51&quot;)]" TableName="SalesByStore" ValuesMode="Columns">
                       <ueab:CreatePivotTableXv2.Body>
                         <ActivityAction>
                           <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,557" sap2010:WorkflowViewState.IdRef="Sequence_6">
@@ -200,7 +223,7 @@
                             </sap:WorkflowViewStateService.ViewState>
                             <ueab:PivotTableFieldX DisplayName="Pivot Field" FieldName="Item" Function="Sum" sap:VirtualizedContainerService.HintSize="416,130" sap2010:WorkflowViewState.IdRef="PivotTableFieldX_1" Type="Row" />
                             <ueab:PivotTableFieldX DisplayName="Pivot Field" FieldName="Total Income" Function="Sum" sap:VirtualizedContainerService.HintSize="416,130" sap2010:WorkflowViewState.IdRef="PivotTableFieldX_2" Type="Value" />
-                            <ueab:InsertExcelChartX InsertedChart="{x:Null}" ChartCategory="Pie" ChartHeight="211" ChartType="xlPie" ChartWidth="355" DisplayName="Insert Chart" sap:VirtualizedContainerService.HintSize="416,237" sap2010:WorkflowViewState.IdRef="InsertExcelChartX_1" InsertIntoSheet="[SalesResults.Sheet(&quot;Planilha2&quot;)]" Left="60" Range="[SalesResults.Sheet(&quot;Planilha2&quot;).Range(&quot;A2:B12&quot;)]" Top="20" />
+                            <ueab:InsertExcelChartX InsertedChart="{x:Null}" ChartCategory="Pie" ChartHeight="211" ChartType="xlPie" ChartWidth="355" DisplayName="Insert Chart" sap:VirtualizedContainerService.HintSize="416,237" sap2010:WorkflowViewState.IdRef="InsertExcelChartX_1" InsertIntoSheet="[SalesResults.Sheet(&quot;Sheet2&quot;)]" Left="60" Range="[SalesResults.Sheet(&quot;Sheet2&quot;).Range(&quot;A2:B12&quot;)]" Top="20" />
                           </Sequence>
                         </ActivityAction>
                       </ueab:CreatePivotTableXv2.Body>
