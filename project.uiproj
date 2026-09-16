@@ -1,0 +1,6 @@
+{
+  "Name": "UsingGlobalConstantsAndVariables",
+  "ProjectType": "Process",
+  "Description": "In this project we will calculate VAT (Value Added Tax) using Global Constants and Variables",
+  "MainFile": "Main.xaml"
+}
