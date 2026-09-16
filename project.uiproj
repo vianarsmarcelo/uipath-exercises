@@ -1,0 +1,6 @@
+{
+  "Name": "Exercise 002_Simple Interest Calculator",
+  "ProjectType": "Process",
+  "Description": "Build a simple interest calculator using different workflows and arguments.",
+  "MainFile": "Main.xaml"
+}
