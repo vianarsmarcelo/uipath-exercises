@@ -1,0 +1,6 @@
+{
+  "Name": "Guessing The Number_State Machine",
+  "ProjectType": "Process",
+  "Description": "A process created to put into practice knowledge about State Machine.",
+  "MainFile": "Main.xaml"
+}
