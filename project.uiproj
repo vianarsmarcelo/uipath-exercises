@@ -1,0 +1,6 @@
+{
+  "Name": "TheIfStatement _UiPathStudio",
+  "ProjectType": "Process",
+  "Description": "A process to put into practice what was taught in the control flow class, concerning the IF statement.",
+  "MainFile": "Main.xaml"
+}
