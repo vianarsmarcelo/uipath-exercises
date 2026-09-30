@@ -1,0 +1,6 @@
+{
+  "Name": "SwitchSequence",
+  "ProjectType": "Process",
+  "Description": "Learning how to use the switch activity.",
+  "MainFile": "Main.xaml"
+}
