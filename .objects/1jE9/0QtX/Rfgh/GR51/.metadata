@@ -1,0 +1,14 @@
+﻿{
+  "Name": "indicator Thumb(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "GR51JEEsXkSSLlIvZN9KNw",
+  "Reference": "gbn9boeDRkWACMomHFsLmw/GR51JEEsXkSSLlIvZN9KNw",
+  "ParentRef": "gbn9boeDRkWACMomHFsLmw/Rfgh0TxbHUyx3K6YkNOLog",
+  "Created": "2026-10-17T16:46:50.650936Z",
+  "Updated": "2026-10-17T16:46:50.650936Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.5.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
