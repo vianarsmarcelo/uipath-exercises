@@ -1,0 +1,14 @@
+﻿{
+  "Name": "EN",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "pLVqm32E90-SICp00f2iHg",
+  "Reference": "hBFk5ZKyNE-jTxBL2EPUtQ/pLVqm32E90-SICp00f2iHg",
+  "ParentRef": "hBFk5ZKyNE-jTxBL2EPUtQ/LtXTDMciM0mZcjHIRTZOHg",
+  "Created": "2026-10-17T12:08:52.5802101Z",
+  "Updated": "2026-10-17T12:08:52.5802101Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.5.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

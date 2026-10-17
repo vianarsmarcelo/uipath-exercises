@@ -1,0 +1,6 @@
+{
+  "Name": "IdentifyUiElements",
+  "ProjectType": "Process",
+  "Description": "A demo made along with User Interface (UI) Automation with Modern Design in Studio (v2024.10).",
+  "MainFile": "Main.xaml"
+}
