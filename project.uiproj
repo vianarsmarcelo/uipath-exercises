@@ -1,0 +1,6 @@
+{
+  "Name": "Exercise 008_Extract Invoice Details",
+  "ProjectType": "Process",
+  "Description": "Exercise from UiPath Automation Explorer learning plan involving the UI elements.",
+  "MainFile": "Main.xaml"
+}

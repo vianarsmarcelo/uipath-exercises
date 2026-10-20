@@ -1,0 +1,14 @@
+﻿{
+  "Name": "47876.4 RON",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "sXK23W9ObESR0MksJFKtzg",
+  "Reference": "KXOAJZgyPkmnqkkN8r4Q4w/sXK23W9ObESR0MksJFKtzg",
+  "ParentRef": "KXOAJZgyPkmnqkkN8r4Q4w/kClOIDQZ9k64Dc-a02eYVw",
+  "Created": "2026-10-20T12:04:03.5870145Z",
+  "Updated": "2026-10-20T12:04:03.5870145Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.5.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

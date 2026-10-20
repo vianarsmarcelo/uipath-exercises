@@ -1,0 +1,14 @@
+﻿{
+  "Name": "RO892123",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "fpC6_4VTjES4bujR6MwGSg",
+  "Reference": "KXOAJZgyPkmnqkkN8r4Q4w/fpC6_4VTjES4bujR6MwGSg",
+  "ParentRef": "KXOAJZgyPkmnqkkN8r4Q4w/kClOIDQZ9k64Dc-a02eYVw",
+  "Created": "2026-10-20T12:02:06.4985166Z",
+  "Updated": "2026-10-20T12:02:06.4985166Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.5.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
