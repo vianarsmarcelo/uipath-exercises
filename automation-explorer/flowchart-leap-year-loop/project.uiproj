@@ -1,0 +1,6 @@
+{
+  "Name": "Loop Exercise in Flowchart",
+  "ProjectType": "Process",
+  "Description": "Checks if a given year is or not a Leap Year using a loop in a Flowchart.",
+  "MainFile": "Main.xaml"
+}
