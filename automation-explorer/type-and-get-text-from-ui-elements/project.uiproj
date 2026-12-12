@@ -1,0 +1,6 @@
+{
+  "Name": "BasicsOfUIAutomation",
+  "ProjectType": "Process",
+  "Description": "UiPath Automation Explorer learning plan about UI Automation.",
+  "MainFile": "Main.xaml"
+}

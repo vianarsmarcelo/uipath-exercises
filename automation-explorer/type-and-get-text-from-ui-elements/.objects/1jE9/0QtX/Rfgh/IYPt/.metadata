@@ -1,0 +1,13 @@
+﻿{
+  "Name": "indicator Thumb",
+  "Type": "Element",
+  "Id": "IYPtASC91Uu2-U_ACtt3Hg",
+  "Reference": "gbn9boeDRkWACMomHFsLmw/IYPtASC91Uu2-U_ACtt3Hg",
+  "ParentRef": "gbn9boeDRkWACMomHFsLmw/Rfgh0TxbHUyx3K6YkNOLog",
+  "Created": "2026-10-17T16:44:06.72977Z",
+  "Updated": "2026-10-17T16:44:06.72977Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.5.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
