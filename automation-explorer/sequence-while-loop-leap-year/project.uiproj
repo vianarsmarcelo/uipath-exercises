@@ -1,0 +1,6 @@
+{
+  "Name": "While Loop",
+  "ProjectType": "Process",
+  "Description": "A simple exercise to practice the while loop. It won't catch exceptions.",
+  "MainFile": "Main.xaml"
+}
