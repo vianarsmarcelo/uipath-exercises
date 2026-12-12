@@ -1,0 +1,6 @@
+{
+  "Name": "ForEach Loop Exercise",
+  "ProjectType": "Process",
+  "Description": "A simple exercis eto practice the ForEach Activity Loop.",
+  "MainFile": "Main.xaml"
+}
