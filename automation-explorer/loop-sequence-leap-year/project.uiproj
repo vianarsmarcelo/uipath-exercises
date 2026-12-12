@@ -1,0 +1,6 @@
+{
+  "Name": "Loop Exercise",
+  "ProjectType": "Process",
+  "Description": "Checks if a given year is or is not a Leap Year using a Do While Loop.",
+  "MainFile": "Main.xaml"
+}
