@@ -1,0 +1,6 @@
+{
+  "Name": "Exercise 009_Table Extraction",
+  "ProjectType": "Process",
+  "Description": "Exercise from UiPath Automation Explorer Learning Plan to practice Table Extraction.",
+  "MainFile": "Main.xaml"
+}
