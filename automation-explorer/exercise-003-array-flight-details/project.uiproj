@@ -1,0 +1,6 @@
+{
+  "Name": "Exercise003_A Process that simulates a flight reservation for users",
+  "ProjectType": "Process",
+  "Description": "Build a simple process that simulates a flight reservation for users. You must request input from the user regarding the destination, departure date, and return date. Then add the user input to an array variable. Lastly, write a text file where you confirm the reservation details using the array variable.\r\n\r\nOutput: Write a text file using the data from the array variable to confirm the user's reservation. ",
+  "MainFile": "Main.xaml"
+}

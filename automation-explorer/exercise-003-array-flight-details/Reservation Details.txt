@@ -1,0 +1,1 @@
+Here are your flight reservation details: destination - New York, departure date - 09/20/2026, return date - 09/30/2026.
