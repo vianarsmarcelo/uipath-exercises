@@ -1,0 +1,6 @@
+{
+  "Name": "Array Type Variables",
+  "ProjectType": "Process",
+  "Description": "Working with arrays in UiPath Studio.",
+  "MainFile": "Main.xaml"
+}
