@@ -1,0 +1,6 @@
+{
+  "Name": "Excel Report Consolidation",
+  "ProjectType": "Process",
+  "Description": "Fecthes data from different Excel spreadsheets, creates a new Excel File, a new spreadsheet, a pivot table and a chart",
+  "MainFile": "Main.xaml"
+}
