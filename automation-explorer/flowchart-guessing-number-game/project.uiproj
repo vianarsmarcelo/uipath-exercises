@@ -1,0 +1,6 @@
+{
+  "Name": "Guessing The Number",
+  "ProjectType": "Process",
+  "Description": "An exercise to practice flowcharts in which the user will guess a random number.",
+  "MainFile": "Main.xaml"
+}
