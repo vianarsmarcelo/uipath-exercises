@@ -1,0 +1,6 @@
+{
+  "Name": "Exercise 011 RegEx",
+  "ProjectType": "Process",
+  "Description": "Exercise from UiPath Associate Learning Plan to practice RegEx.",
+  "MainFile": "Main.xaml"
+}
